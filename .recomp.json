@@ -1,0 +1,15 @@
+{
+  "game": "Bushido Blade",
+  "system": "PS1",
+  "type": "decomp",
+  "project": "bushidoblade_remix",
+  "status": "exploring",
+  "approach": "Recover readable source and compare compiled functions against the original program.",
+  "notes": "Snapshot 2026-12-14: 1,038/1,360 rows marked matched; 172,400/418,172 recorded bytes (41.23%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Documentation-only staging; public source or a release is needed for listing.",
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "original": {
+    "serial": "SCUS-94180",
+    "region": "North America",
+    "sha1": "f37779fe9228d4337611e326dbc3bbe391e3b871"
+  }
+}
